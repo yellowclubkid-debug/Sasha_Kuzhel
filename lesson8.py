@@ -38,12 +38,32 @@
 #     mark_lst.append(mark)
 #     print(mark_lst)
 # print("Итоговый список", mark_lst)
-names=input("Введите имена через пробел ").split()
-name=input("Введите имя человека, индекс которого хотите найти ")
-count=0
-while count<len(names):
-    if name==names[count].lower():
-        print(f"имя: {names[count] }"
-          f" индекс: {count}")
-        break
-    count+=1
+# names=input("Введите имена через пробел ").split()
+# name=input("Введите имя человека, индекс которого хотите найти ")
+# count=0
+# while count<len(names):
+#     if name==names[count].lower():
+#         print(f"имя: {names[count] }"
+#           f" индекс: {count}")
+#         break
+#     count+=1
+# a=0
+# for a in range (5):
+#     print(a)
+# r1=range(0, 21, 2)
+# print(list(r1))
+# names=["Саша", "Лёша", "Маша"]
+# for i in names:
+#     print(i)
+# for i in range(3):
+#     print(names[i])
+# num=int(input("Введите число "))
+# s=0
+# for i in range(1, num+1):
+#     print(i)
+#     s+=i
+# print(s)
+num=int(input("Введите число до ста "))
+for i in range(1,num+1):
+    if num%i==0:
+        print(i)
