@@ -63,7 +63,7 @@
 #     print(i)
 #     s+=i
 # print(s)
-num=int(input("Введите число до ста "))
-for i in range(1,num+1):
-    if num%i==0:
-        print(i)
+# num=int(input("Введите число до ста "))
+# for i in range(1,num+1):
+#     if num%i==0:
+#         print(i)
